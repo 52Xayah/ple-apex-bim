@@ -1,0 +1,1 @@
+Generated IFC4 site, building solids, storeys and phased networks. Blind compliance unverified.

@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-31T11:50:39Z",
+  "harness": {
+    "name": "apex-bim-site4b",
+    "model_api": "openai-compatible/ple-qwen4b:16k",
+    "tree": "9b78fb3fab288da4b4f0459d73dc665cbd9dfdad3cabedee1625e2255246d358",
+    "files": {
+      ".gitattributes": "100644 508bccfec87db3eab6e519c2af158794a4395d46",
+      ".gitignore": "100644 84c981888b38eb1c2ee6a692adc3e1333cea6221",
+      "KAGGLE_WRITEUP.md": "100644 3e38e910f4669567ca99c8ee28342d575a90b30d",
+      "README.md": "100644 7da6b87aa85514d8899bdc67c508f47ac027ed1d",
+      "bim_agent.py": "100644 76ca4da7efbc33c2b29af8be1b1f87753b03a2f6",
+      "hall.py": "100644 f5daaf3e54aec7bf78c5ae3c5153208fe8312397",
+      "llm_client.py": "100644 67e82b95b014b1f5760233f13df7371f73be16e2",
+      "prompts.py": "100644 d1d1a46c51013e77610a7fcb46b2fd7766ac05d8",
+      "requirements.txt": "100644 46ccacb6a979972b06c956ddb352a86fe9e7fe9d",
+      "serve.py": "100644 72dc502ba89bcda757bad31bdff3f08e0eed161c",
+      "submission.yaml": "100644 ad88eba757d24e71e01737354c4be1f181a1e132",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40",
+      "tools.py": "100644 e7f34229662554955626c8cdf9417a32e6b9fff3",
+      "writer.py": "100644 eb5884b8084a083c5e2e9abee4e33b4df45f78bc"
+    },
+    "commit": "a626e06a3dc5dd83c1a676d7140496c44f976396",
+    "dirty": false
+  },
+  "tasks": {
+    "data-hall-mep-routing": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "run-20261231-193725",
+      "trial": "data-hall-mep-routing__2WrKjak",
+      "ended": "ok",
+      "reward": 0.976923,
+      "tree": "e72b18965a321d784bf1b08529fe111f4e45b8ac25739f59f942208223c94d95",
+      "files": {
+        "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "134a4801e951beafa2eb03a5e135c02716cfc25f"
+      },
+      "final_message": "88a64d5815c81dafcad19e034d776e82caaca3a7",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing-offset": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "run-20261231-193725",
+      "trial": "data-hall-mep-routing-offset__Ndtb4Wr",
+      "ended": "ok",
+      "reward": 0.972477,
+      "tree": "e72b18965a321d784bf1b08529fe111f4e45b8ac25739f59f942208223c94d95",
+      "files": {
+        "app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py": "9562be3576ff81780a838542ac37af7b010afccf"
+      },
+      "final_message": "a32825e99614b141c3615ee987d8664de5c40db5",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-center-site-model": {
+      "run": "run-20261231-193905",
+      "trial": "data-center-site-model__9HKDFRW",
+      "ended": "ok",
+      "reward": 1.0,
+      "tree": "9b78fb3fab288da4b4f0459d73dc665cbd9dfdad3cabedee1625e2255246d358",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "app/files/frontier__DCBim__p6_002/submission/model.ifc": "f926a97a4e64c5426f3b8cc0ff128ac4ebd0de09"
+      },
+      "final_message": "f8265168a6d0029a0859bb6aac9d6ae4be2935d5",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
